@@ -1,0 +1,7 @@
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\bin\Debug\Garaje.exe.config
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\bin\Debug\Garaje.exe
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\bin\Debug\Garaje.pdb
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\obj\Debug\Garaje.csproj.AssemblyReference.cache
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\obj\Debug\Garaje.csproj.CoreCompileInputs.cache
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\obj\Debug\Garaje.exe
+C:\Users\Ariel\OneDrive\Documentos\GitHub\POO_UMH_Ariel_Hernandez\Parcial_I\Ejercicios\Garaje\Garaje\obj\Debug\Garaje.pdb
