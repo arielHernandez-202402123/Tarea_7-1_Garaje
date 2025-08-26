@@ -31,12 +31,13 @@ namespace Garaje.Clases
         {
             espaciosOcupados = espaciosOcupados + solicitados;
 
-            // Validación simple para no sobrepasar la capacidad
+            // Validación de capacidad
             if (espaciosOcupados > capacidadEspacios)
             {
                 espaciosOcupados = capacidadEspacios;
                 Console.WriteLine("Garaje lleno...");
             }
+
 
             espaciosOcupados = capacidadEspacios;
             Console.WriteLine("Garaje lleno...");
@@ -55,3 +56,6 @@ namespace Garaje.Clases
     
     }
 }
+// 10 cap 3 ocu
+// 7 disp
+// 4 sol (Valiación 4 
